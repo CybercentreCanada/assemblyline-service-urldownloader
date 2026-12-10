@@ -13,7 +13,9 @@ RUN apt-get update && \
     apt-get upgrade -y && \
     apt-get install -y --no-install-recommends \
     $(grep -vE "^\s*(#|$)" /tmp/setup/pkglist.txt | tr "\n" " ") && \
-    rm -rf /tmp/setup/pkglist.txt /var/lib/apt/lists/*
+    rm -rf /tmp/setup/pkglist.txt /var/lib/apt/lists/* && \
+    # Ensure OpenJDK 21 includes the CVE-2026-114938 (Java4Shell) fix
+    dpkg --compare-versions "$(dpkg-query -W -f='${Version}' openjdk-21-jre-headless)" ge "21.0.13.1"
 
 RUN wget -O ./google-chrome-stable_amd64.deb https://dl.google.com/linux/chrome/deb/pool/main/g/google-chrome-stable/google-chrome-stable_$CHROME_VERSION-1_amd64.deb && \
     apt update -y && \
@@ -22,7 +24,7 @@ RUN wget -O ./google-chrome-stable_amd64.deb https://dl.google.com/linux/chrome/
     mkdir -p /opt/al_service/urldownloader/kangooroo /etc/opt/chrome/policies/managed && \
     wget -O ./chromedriver-linux64.zip https://storage.googleapis.com/chrome-for-testing-public/$CHROME_VERSION/linux64/chromedriver-linux64.zip && \
     unzip -j -d /opt/al_service/urldownloader/kangooroo ./chromedriver-linux64.zip chromedriver-linux64/chromedriver && \
-    rm -f ./google-chrome-stable_current_amd64.deb ./chromedriver-linux64.zip && \
+    rm -f ./google-chrome-stable_amd64.deb ./chromedriver-linux64.zip && \
 
     # Download and install Kangooroo from Github
     wget -O ./KangoorooStandalone.zip https://github.com/CybercentreCanada/kangooroo/releases/download/$KANGOOROO_VERSION/KangoorooStandalone.zip && \
