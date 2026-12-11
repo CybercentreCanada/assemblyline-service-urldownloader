@@ -82,7 +82,7 @@
             "thumb": {
               "description": "Screenshot of https://gklnd.pages.dev/ (thumbnail)",
               "name": "screenshot.png.thumb",
-              "sha256": "51f14bddb08ef00b341229cb6827340676a3eca40d67b6115a16f1c5f13bb6b9"
+              "sha256": "5416e3f7da5eb698300a384eb0842eacc439860297836355c4126e47847bbc7c"
             }
           }
         ],
@@ -437,12 +437,12 @@
         "sha256": "4c1606563842cce5f1788329d4417ae3618b33c6365c56a7122439b6ab45c977"
       },
       {
-        "name": "screenshot.png.thumb",
-        "sha256": "51f14bddb08ef00b341229cb6827340676a3eca40d67b6115a16f1c5f13bb6b9"
-      },
-      {
         "name": "screenshot.png",
         "sha256": "5319a2a5c92a73a3faf9097760efb36422dd492fc63a9f5e947457f214fc88a5"
+      },
+      {
+        "name": "screenshot.png.thumb",
+        "sha256": "5416e3f7da5eb698300a384eb0842eacc439860297836355c4126e47847bbc7c"
       },
       {
         "name": "dm.png",

@@ -82,7 +82,7 @@
             "thumb": {
               "description": "Screenshot of https://json.schemastore.org/eslintrc.json (thumbnail)",
               "name": "screenshot.png.thumb",
-              "sha256": "d119ac4b4db7ddad75b02a2e78f2c05d01b90f97448a038f4bd45f077920eaaf"
+              "sha256": "299667979a6d1eac96047ce5ffe847c4652b2250448a27cfcc0e741c49707b0a"
             }
           }
         ],
@@ -158,16 +158,16 @@
         "sha256": "0550df332d6ec6fb41fc3ce4d5a5efd2f779ecb0c7759854e5c95d4ec68a531e"
       },
       {
+        "name": "screenshot.png.thumb",
+        "sha256": "299667979a6d1eac96047ce5ffe847c4652b2250448a27cfcc0e741c49707b0a"
+      },
+      {
         "name": "screenshot.png",
         "sha256": "72f6f3f34fb3d12969d3c9d0cc16bba01fc3dc0a8fa0a2ad246c1ce795ddf77d"
       },
       {
         "name": "session.har",
         "sha256": "b540c44149cadce57692c54c5e99faef092ca1e6bc9a84eb6299714999cc0c68"
-      },
-      {
-        "name": "screenshot.png.thumb",
-        "sha256": "d119ac4b4db7ddad75b02a2e78f2c05d01b90f97448a038f4bd45f077920eaaf"
       }
     ]
   },
