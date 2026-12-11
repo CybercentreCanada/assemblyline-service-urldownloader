@@ -91,7 +91,7 @@
             "thumb": {
               "description": "Screenshot of https://google.com/amp/s/dcexchanges.com/wpfiles/lobatan/YmxlaEBoZXJlLmNvbQ== (thumbnail)",
               "name": "screenshot.png.thumb",
-              "sha256": "cecc08e3999173bd0548ae309f9e75009eb4a5ec0705af45437b1e65e0569b1b"
+              "sha256": "e3c2e986c16fa67f5a1754b3be952205603cc876d024e131c5eda72c293d8fa4"
             }
           }
         ],
@@ -259,7 +259,7 @@
       },
       {
         "name": "screenshot.png.thumb",
-        "sha256": "cecc08e3999173bd0548ae309f9e75009eb4a5ec0705af45437b1e65e0569b1b"
+        "sha256": "e3c2e986c16fa67f5a1754b3be952205603cc876d024e131c5eda72c293d8fa4"
       }
     ]
   },

@@ -96,7 +96,7 @@
             "thumb": {
               "description": "Screenshot of http://perdu.com  (thumbnail)",
               "name": "screenshot.png.thumb",
-              "sha256": "07e406815c7a634589ff9c371bf6364aea1c04734f0bd98f04e513e5ea66a2ed"
+              "sha256": "d351851d93c83642af933b173160a38a3808b76dad5aab047801fc59e67f97f9"
             }
           }
         ],
@@ -168,16 +168,16 @@
     ],
     "supplementary": [
       {
-        "name": "screenshot.png.thumb",
-        "sha256": "07e406815c7a634589ff9c371bf6364aea1c04734f0bd98f04e513e5ea66a2ed"
-      },
-      {
         "name": "screenshot.png",
         "sha256": "39d75f4693c1cfe7bf847391d7988dbff5487eba3d8c2be9704a924965dae585"
       },
       {
         "name": "results.json",
         "sha256": "6d0797173be63d99d6fbd6aa4f5f033f93c277fdb8367aa8f0606059650b256e"
+      },
+      {
+        "name": "screenshot.png.thumb",
+        "sha256": "d351851d93c83642af933b173160a38a3808b76dad5aab047801fc59e67f97f9"
       },
       {
         "name": "session.har",

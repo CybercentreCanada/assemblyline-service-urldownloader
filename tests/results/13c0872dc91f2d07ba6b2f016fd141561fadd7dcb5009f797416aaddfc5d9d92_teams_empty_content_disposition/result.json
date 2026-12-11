@@ -74,7 +74,7 @@
             "thumb": {
               "description": "Screenshot of https://teams.microsoft.com/_#/one/viewer/teams_ns/https:~2F~2Fsite.com (thumbnail)",
               "name": "screenshot.png.thumb",
-              "sha256": "1b8b2234234d65230b4a20c8d056286f48369b88138ef5b04b6286e0e6aa0e6c"
+              "sha256": "895d360a8983c26d968a6da1224020d509f5caff3898e393be7e0c5bbf6fb1c8"
             }
           }
         ],
@@ -146,16 +146,16 @@
     ],
     "supplementary": [
       {
-        "name": "screenshot.png.thumb",
-        "sha256": "1b8b2234234d65230b4a20c8d056286f48369b88138ef5b04b6286e0e6aa0e6c"
-      },
-      {
         "name": "screenshot.png",
         "sha256": "69453cac4c4b32076c6a9c8c96fb5b9b8021ef518879f6b07645b00cc007863c"
       },
       {
         "name": "results.json",
         "sha256": "7479ae5534e5e3fddd5eb3190ca4c064fa1cff23a9a068be3df1864f27f729f2"
+      },
+      {
+        "name": "screenshot.png.thumb",
+        "sha256": "895d360a8983c26d968a6da1224020d509f5caff3898e393be7e0c5bbf6fb1c8"
       },
       {
         "name": "session.har",
