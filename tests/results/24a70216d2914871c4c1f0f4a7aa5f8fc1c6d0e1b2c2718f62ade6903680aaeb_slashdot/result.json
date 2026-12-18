@@ -82,7 +82,7 @@
             "thumb": {
               "description": "Screenshot of https://news.slashdot.org/comments.pl?sid=11253499&cid=55399795 (thumbnail)",
               "name": "screenshot.png.thumb",
-              "sha256": "b6533e20e9e2cca81fddd286940f1e1d827e6369731602fbbc08a3d666eb6c4a"
+              "sha256": "16916d454b5c3d1cc5d1f96d9ba3e8fb09067fc60784410fa74d0c1e3bce8077"
             }
           }
         ],
@@ -1639,6 +1639,10 @@
         "sha256": "0b8a20373c6dd04e091902226d922b3688143a8938afb9d283d889de7b55ceb5"
       },
       {
+        "name": "screenshot.png.thumb",
+        "sha256": "16916d454b5c3d1cc5d1f96d9ba3e8fb09067fc60784410fa74d0c1e3bce8077"
+      },
+      {
         "name": "app.css",
         "sha256": "1f0d56bbf30621757c426a5ee211a372f52058c618a671357815944e305bb816"
       },
@@ -1721,10 +1725,6 @@
       {
         "name": "https://ce.lijit.com/merge?pid=5110&3pid=3476744686053029940",
         "sha256": "b1442e85b03bdcaf66dc58c7abb98745dd2687d86350be9a298a1d9382ac849b"
-      },
-      {
-        "name": "screenshot.png.thumb",
-        "sha256": "b6533e20e9e2cca81fddd286940f1e1d827e6369731602fbbc08a3d666eb6c4a"
       },
       {
         "name": "glyphish-icons-16-w.webp",
